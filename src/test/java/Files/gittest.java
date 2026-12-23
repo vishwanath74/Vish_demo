@@ -7,8 +7,12 @@ public class gittest {
         System.out.println("and validate all these printing statement");
         gittest test =new gittest();
         test.git_underscore();
+        test.git_git_me();
     }
     void git_underscore(){
+        System.out.println("calling method");
+    }
+    void git_git_me(){
         System.out.println("calling method");
     }
 }
