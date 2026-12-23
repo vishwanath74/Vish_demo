@@ -15,6 +15,11 @@ public class TestNG1 {
     @AfterMethod
     void TearDown(){
         System.out.println("After Method");
+
+        }
+    @BeforeMethod
+    void git_method(){
+        System.out.println("To test for Git operation");
     }
 
 
