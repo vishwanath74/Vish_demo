@@ -13,6 +13,16 @@ public class gittest {
         System.out.println("calling method");
     }
     void git_git_me(){
+
         System.out.println("calling method");
+    }
+
+    void git_branch1(){
+
+        System.out.println("Branch method 1");
+    }
+    void git_branch2(){
+
+        System.out.println("Branch method 2");
     }
 }
